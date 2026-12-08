@@ -1,0 +1,7 @@
+Woman Base Mesh by Grab3D
+License: CC0 1.0 (public domain dedication)
+Source: https://grab3d.com/models/characters/woman-base-character/
+Direct GLB: https://grab3d.com/dl/woman-base-character/woman-base-character.glb
+
+The website loads this model from the source URL by default. For offline use,
+download the GLB and place it in assets/3d/woman-base-character.glb.
